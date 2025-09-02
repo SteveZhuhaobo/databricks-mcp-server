@@ -1,0 +1,13 @@
+{
+  "tests/test_build_distribution.py::TestVersionManagement::test_version_parsing": true,
+  "tests/test_build_distribution.py::TestVersionManagement::test_version_bumping": true,
+  "tests/test_distribution_workflow.py::TestDistributionWorkflow::test_validation_workflow": true,
+  "tests/test_distribution_workflow.py::TestDistributionWorkflow::test_release_workflow": true,
+  "tests/test_distribution_workflow.py::TestDistributionWorkflow::test_dependency_validation": true,
+  "tests/test_distribution_workflow.py::TestDistributionWorkflow::test_version_consistency": true,
+  "tests/test_distribution_workflow.py::TestAutomatedWorkflows::test_github_actions_syntax": true,
+  "tests/test_distribution_workflow.py::TestAutomatedWorkflows::test_makefile_targets": true,
+  "tests/test_distribution_workflow.py::TestAutomatedWorkflows::test_script_executability": true,
+  "tests/test_distribution_workflow.py::TestDistributionValidation::test_validation_script_functionality": true,
+  "tests/test_package_validation.py::TestCrossPlatformCompatibility::test_path_handling": true
+}
